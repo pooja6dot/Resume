@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Pooja Tiwari, MBA (HR Specialization) candidate at Lovely Professional University.">
+    <title>Pooja Tiwari | MBA student</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="scroll-progress"></div>
+
+    <div class="bg-orbs">
+        <div id="blob"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+
+        <!-- Ambient shapes for depth -->
+        <div class="shape cube cube-1"></div>
+        <div class="shape cube cube-2"></div>
+        <div class="shape ring ring-1"></div>
+    </div>
+    <div id="blob-blur"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo hover-target">PT<span></span></a>
+            <div class="nav-right">
+                <div class="nav-links">
+                    <a href="#about" class="hover-target">About</a>
+                    <a href="#skills" class="hover-target">Skills</a>
+                    <a href="#experience" class="hover-target">Experience</a>
+                    <a href="#education" class="hover-target">Education</a>
+                    <a href="#certifications" class="hover-target">Certifications</a>
+                </div>
+                <button id="theme-toggle" class="theme-btn hover-target" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="greeting slide-in-left">Hi, I'm</p>
+                <h1 class="name slide-in-left delay-1">Pooja Tiwari</h1>
+                <h2 class="motto slide-in-left delay-2">HR &bull; People &bull; Growth</h2>
+                <p class="summary slide-in-left delay-3">
+                    Motivated MBA student specialising in Human Resources at Lovely Professional University, with a BBA background in HR and a strong interest in talent acquisition, training &amp; development, employee engagement, HR operations and people analytics. Experienced in academic projects, business presentations, team-based competitions and practical operations exposure. Demonstrated initiative through a student-led venture that generated ₹20,100 in revenue. A collaborative quick learner with communication, problem-solving and coordination skills, eager to contribute and grow in a corporate HR environment.
+                </p>
+                <div class="social-links slide-in-up delay-4" style="align-items: center;">
+                    <a href="#cta" class="chip hover-target primary-chip"><i class="fas fa-handshake"></i> Let's Connect</a>
+                    <a href="resume.pdf" target="_blank" class="chip hover-target primary-chip" style="margin-left: 10px;"><i class="fas fa-file-download"></i> Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-img-container slide-in-right delay-2 hover-scale">
+                <img src="pooja.jpeg" alt="Pooja Tiwari" class="hero-img">
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="section-title fade-up">My <span>Skills</span></h2>
+            <div class="skills-grid fade-up delay-1">
+
+                <div class="skills-category glass">
+                    <div class="skills-cat-header">
+                        <div class="skills-cat-icon"><i class="fas fa-users"></i></div>
+                        <h3>HR Skills</h3>
+                    </div>
+                    <ul class="skills-list">
+                        <li><i class="fas fa-check-circle"></i> Human Resource Management</li>
+                        <li><i class="fas fa-check-circle"></i> Talent Acquisition</li>
+                        <li><i class="fas fa-check-circle"></i> Training &amp; Development</li>
+                        <li><i class="fas fa-check-circle"></i> Employee Engagement</li>
+                        <li><i class="fas fa-check-circle"></i> HR Administration</li>
+                    </ul>
+                </div>
+
+                <div class="skills-category glass">
+                    <div class="skills-cat-header">
+                        <div class="skills-cat-icon"><i class="fas fa-briefcase"></i></div>
+                        <h3>Business Skills</h3>
+                    </div>
+                    <ul class="skills-list">
+                        <li><i class="fas fa-check-circle"></i> Communication</li>
+                        <li><i class="fas fa-check-circle"></i> Teamwork</li>
+                        <li><i class="fas fa-check-circle"></i> Leadership</li>
+                        <li><i class="fas fa-check-circle"></i> Presentation</li>
+                        <li><i class="fas fa-check-circle"></i> Problem Solving</li>
+                        <li><i class="fas fa-check-circle"></i> Decision Making</li>
+                    </ul>
+                </div>
+
+                <div class="skills-category glass">
+                    <div class="skills-cat-header">
+                        <div class="skills-cat-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Tools &amp; Professional</h3>
+                    </div>
+                    <ul class="skills-list">
+                        <li><i class="fas fa-check-circle"></i> MS Excel</li>
+                        <li><i class="fas fa-check-circle"></i> PowerPoint</li>
+                        <li><i class="fas fa-check-circle"></i> Data Visualization</li>
+                        <li><i class="fas fa-check-circle"></i> Basic HR Analytics</li>
+                        <li><i class="fas fa-check-circle"></i> Public Speaking</li>
+                        <li><i class="fas fa-check-circle"></i> Stakeholder Coordination</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <section id="projects" class="section">
+            <h2 class="section-title fade-up">Projects &amp; <span>Competitions</span></h2>
+            <div class="projects-grid">
+
+                <div class="project-card glass fade-up tilt-card hover-target">
+                    <div class="glass-glare"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-meta">CaseCraft 2026</div>
+                            <h3>Case Study Presentation Competition</h3>
+                            <div class="tech-stack">
+                                <span>Business Analysis</span><span>Finance</span><span>Presentation</span>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Collaborated with a four-member team to analyse the Sun Pharma–Organon strategic acquisition case.</li>
+                            <li>Contributed to deal context, business analysis, financing approach, risk assessment and proposed solutions.</li>
+                            <li>Presented the case and participated in the jury question-and-answer session.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-up tilt-card hover-target delay-1">
+                    <div class="glass-glare"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-meta">Student Entrepreneurship Project</div>
+                            <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap;">
+                                <h3 style="margin:0;">FENSC Premium Cap Brand</h3>
+                                <a href="https://fensc.netlify.app/" target="_blank" class="project-link-btn hover-target">
+                                    <i class="fas fa-external-link-alt"></i> Visit Website
+                                </a>
+                            </div>
+                            <div class="tech-stack">
+                                <span>Branding</span><span>Marketing</span><span>Direct Selling</span>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Contributed to launching and promoting a student-led premium cap brand through brand positioning, pricing, direct selling and customer interaction.</li>
+                            <li>Generated ₹20,100 in revenue through targeted customer pitching, on-ground sales and team coordination.</li>
+                            <li>Applied practical techniques in brand positioning, pricing strategy, revenue generation and customer engagement.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-up tilt-card hover-target delay-2">
+                    <div class="glass-glare"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-meta">Operations Project</div>
+                            <h3>Royal Dairy Farm</h3>
+                            <div class="tech-stack">
+                                <span>Operations</span><span>Process Flow</span><span>Quality</span>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Observed dairy-farm operations including process flow, production activities, resource utilisation, quality practices and operational coordination.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card glass fade-up tilt-card hover-target delay-3">
+                    <div class="glass-glare"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div class="project-meta">Smart India Hackathon</div>
+                            <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap;">
+                                <h3 style="margin:0;">Team Member – SIH</h3>
+                                <a href="https://github.com/indranildey16/SatQuery" target="_blank" class="project-link-btn hover-target">
+                                    <i class="fab fa-github"></i> View on GitHub
+                                </a>
+                            </div>
+                            <div class="tech-stack">
+                                <span>Teamwork</span><span>Idea Development</span><span>Problem Solving</span>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Collaborated with a multidisciplinary student team, including CSE students, contributing to idea development, teamwork, communication and problem-solving in an innovation-focused competition.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="two-col-grid">
+                <div class="col-left">
+                    <h2 class="section-title fade-up"><span>Education</span></h2>
+                    <div class="timeline">
+                        <div class="timeline-item slide-in-left delay-1">
+                            <div class="timeline-dot pulse-dot"></div>
+                            <div class="timeline-date">2026 – 2028</div>
+                            <h4 class="timeline-title">MBA – Human Resources | Pursuing</h4>
+                            <p class="timeline-subtitle">Lovely Professional University (LPU), Phagwara, Punjab</p>
+                        </div>
+                        <div class="timeline-item slide-in-left delay-2">
+                            <div class="timeline-dot pulse-dot"></div>
+                            <div class="timeline-date">Completed 2026</div>
+                            <h4 class="timeline-title">BBA – Human Resources</h4>
+                            <p class="timeline-subtitle">Modi Institute of Management &amp; Technology (MIMT), Kota, Rajasthan</p>
+                            <p class="timeline-highlight">CGPA: 8.30</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-right">
+                    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem;">
+                        <h2 id="certifications" class="section-title fade-up delay-1" style="margin:0;">Certifications</h2>
+                        <a href="certificates.html" class="cert-view-btn hover-target">
+                            <i class="fas fa-external-link-alt"></i> View All Certificates
+                        </a>
+                    </div>
+
+                    <div class="cert-grid">
+                        <div class="cert-card glass slide-in-right hover-scale hover-target" onclick="openLightbox('5.jpeg','Administrative Human Resources')" style="cursor:pointer;">
+                            <i class="fas fa-users cert-icon floating"></i>
+                            <div>
+                                <h4>HR Foundations: Core Human Resources</h4>
+                                <p>LinkedIn Learning <span class="cert-date">· 2026</span></p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass slide-in-right delay-1 hover-scale hover-target" onclick="openLightbox('5.jpeg','Administrative Human Resources')" style="cursor:pointer;">
+                            <i class="fas fa-users-cog cert-icon floating" style="animation-delay:0.3s"></i>
+                            <div>
+                                <h4>Administrative Human Resources</h4>
+                                <p>LinkedIn Learning <span class="cert-date">· 2026</span></p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass slide-in-right delay-2 hover-scale hover-target" onclick="openLightbox('2.jpeg','Generative AI, Recruiting, and Talent Acquisition')" style="cursor:pointer;">
+                            <i class="fas fa-robot cert-icon floating" style="animation-delay:0.6s"></i>
+                            <div>
+                                <h4>Generative AI: Recruiting &amp; Talent Acquisition</h4>
+                                <p>LinkedIn Learning <span class="cert-date">· 2026</span></p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass slide-in-right delay-3 hover-scale hover-target" onclick="openLightbox('22.jpeg','Exploratory Data Analysis')" style="cursor:pointer;">
+                            <i class="fas fa-search-plus cert-icon floating" style="animation-delay:0.9s"></i>
+                            <div>
+                                <h4>Exploratory Data Analysis</h4>
+                                <p>FutureSkills / Nasscom <span class="cert-date">· 2026</span></p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass slide-in-right delay-1 hover-scale hover-target" onclick="openLightbox('24.jpeg','Generative AI in HR')" style="cursor:pointer;">
+                            <i class="fas fa-microchip cert-icon floating" style="animation-delay:1.2s"></i>
+                            <div>
+                                <h4>Generative AI in HR</h4>
+                                <p>LinkedIn Learning <span class="cert-date">· 2026</span></p>
+                            </div>
+                        </div>
+                        <div class="cert-card glass slide-in-right delay-2 hover-scale hover-target" onclick="openLightbox('30.jpeg','Communication Skills for Modern Management')" style="cursor:pointer;">
+                            <i class="fas fa-microphone-alt cert-icon floating" style="animation-delay:1.5s"></i>
+                            <div>
+                                <h4>Communication Skills for Modern Management</h4>
+                                <p>LinkedIn Learning <span class="cert-date">· 2026</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="career-goals" class="section" style="padding-top: 20px;">
+            <h2 class="section-title fade-up">🎯 Career <span>Goal</span></h2>
+            <div class="glass fade-up delay-1 tilt-card hover-target"
+                style="padding: 2.5rem; border-radius: 20px; text-align: center; margin-bottom: 5rem;">
+                <div class="glass-glare"></div>
+                <p style="font-size: 1.25rem; line-height: 1.8; font-style: italic; color: var(--text-primary);">
+                    "To build a career in HR by applying academic knowledge, strengthening practical skills, and
+                    contributing to people-focused and business-oriented initiatives."
+                </p>
+            </div>
+
+            <h2 class="section-title fade-up delay-2">Why Work With <span>Me?</span></h2>
+            <div class="skills-container fade-up delay-3">
+                <div class="skill-card glass tilt-card hover-target" style="text-align: center; padding: 2.5rem 2rem;">
+                    <div class="glass-glare"></div>
+                    <div class="skill-icon pulse-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Quick Learner</h3>
+                    <p style="margin-top: 1rem; opacity: 0.85;">Highly adaptable and eager to master new concepts,
+                        tools, and industry best practices in HR and business management.</p>
+                </div>
+                <div class="skill-card glass tilt-card hover-target" style="text-align: center; padding: 2.5rem 2rem;">
+                    <div class="glass-glare"></div>
+                    <div class="skill-icon pulse-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Team Collaborator</h3>
+                    <p style="margin-top: 1rem; opacity: 0.85;">Proven ability to work in multidisciplinary teams —
+                        from hackathons to case competitions — with strong communication and coordination.</p>
+                </div>
+                <div class="skill-card glass tilt-card hover-target" style="text-align: center; padding: 2.5rem 2rem;">
+                    <div class="glass-glare"></div>
+                    <div class="skill-icon pulse-icon"><i class="fas fa-microphone-alt"></i></div>
+                    <h3>Confident Communicator</h3>
+                    <p style="margin-top: 1rem; opacity: 0.85;">Experienced in public speaking, jury presentations, and
+                        stakeholder coordination, bringing clarity and confidence to every interaction.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta" class="section cta-section fade-up delay-1">
+            <div class="cta-card glass tilt-card hover-target">
+                <div class="glass-glare"></div>
+                <h2>Let's connect and grow together</h2>
+                <p>I am actively looking for HR internship and management trainee opportunities. Feel free to reach out
+                    — whether you have an opportunity, a question, or just want to say hi!</p>
+                <a href="mailto:pooja1982@gmail.com" class="cta-btn hover-target">Say Hello <i
+                        class="fas fa-paper-plane"></i></a>
+                <div class="social-links" style="justify-content: center; margin-top: 2rem; display: flex; gap: 1rem;">
+                    <a href="https://www.linkedin.com/in/poojatiwari6" target="_blank" class="social-icon hover-target"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:pooja1982@gmail.com" class="social-icon hover-target"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+919343479676" class="social-icon hover-target"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="fade-up delay-2">
+            <div class="footer-content">
+                <p style="font-size:0.8rem; color:var(--text-secondary); margin-bottom:0.4rem;">Made by JT6 Productions.</p>
+                <p>&copy; 2026 Pooja Tiwari. MBA Candidate | HR Specialization.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+        <div class="lightbox-inner">
+            <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+            <p class="lightbox-title" id="lightbox-title"></p>
+        </div>
+    </div>
+
+    <button id="back-to-top" class="hover-target" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script>
+        function openLightbox(img, title) {
+            document.getElementById('lightbox-img').src = img;
+            document.getElementById('lightbox-title').textContent = title;
+            document.getElementById('lightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLightbox(e) {
+            if (!e || e.target === document.getElementById('lightbox') || e.currentTarget.classList.contains('lightbox-close')) {
+                document.getElementById('lightbox').classList.remove('active');
+                document.getElementById('lightbox-img').src = '';
+                document.body.style.overflow = '';
+            }
+        }
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+    </script>
+</body>
+
+</html>
